@@ -1,0 +1,10 @@
+{
+  "name": "PREDIXA - Pronostics Football",
+  "short_name": "PREDIXA",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "description": "Analyses et probabilités football transparentes."
+}
