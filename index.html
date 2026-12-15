@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="fr">
 <head>
@@ -9,39 +10,105 @@
   <link rel="stylesheet" href="./style.css">
   <title>PREDIXA</title>
 </head>
+
 <body>
   <div class="app-shell">
+
     <header class="topbar">
-      <a class="brand" href="./"><span class="brand-mark">P</span><span>PREDI<span class="blue">XA</span></span></a>
+      <a class="brand" href="./">
+        <span class="brand-mark">P</span>
+        <span>PREDI<span class="blue">XA</span></span>
+      </a>
       <span class="live-pill"><i></i> ANALYSE FOOTBALL</span>
     </header>
+
     <main>
+
       <section class="hero">
         <p class="eyebrow">LE FOOTBALL, DÉCRYPTÉ</p>
         <h1>Décide avec<br><span class="blue">plus de données.</span></h1>
-        <p class="sub">Des probabilités estimées, des analyses transparentes. Jamais de pari garanti.</p>
+        <p class="sub">
+          Des probabilités estimées, des analyses transparentes.
+          Jamais de pari garanti.
+        </p>
       </section>
+
       <section class="date-row">
-        <div><p class="eyebrow">CENTRE DE MATCHS</p><h2>Les rencontres</h2></div>
+        <div>
+          <p class="eyebrow">CENTRE DE MATCHS</p>
+          <h2>Les rencontres</h2>
+        </div>
         <span class="date-chip" id="today"></span>
       </section>
+
+      <!-- MATCHS RÉELS -->
       <section class="empty-card" id="matches">
         <div class="ball-icon">⚽</div>
-        <h3>Connexion des données en préparation</h3>
-        <p>Les rencontres et analyses apparaîtront ici dès que la source de données sera configurée. Aucun match ni pronostic n'est inventé.</p>
-        <span class="status-tag">SOURCE DE DONNÉES NON CONNECTÉE</span>
+        <h3>Chargement des rencontres...</h3>
+        <p>
+          Récupération des matchs réels depuis
+          la source de données PREDIXA.
+        </p>
+        <span class="status-tag">CONNEXION EN COURS</span>
       </section>
-      <section class="section-head"><div><p class="eyebrow">MÉTHODE PREDIXA</p><h2>Une analyse claire</h2></div></section>
+
+      <section class="section-head" id="method">
+        <div>
+          <p class="eyebrow">MÉTHODE PREDIXA</p>
+          <h2>Une analyse claire</h2>
+        </div>
+      </section>
+
       <div class="feature-grid">
-        <article class="feature"><span class="feature-icon">⌁</span><h3>Probabilités</h3><p>Estimations 1N2, buts et double chance.</p></article>
-        <article class="feature"><span class="feature-icon">◷</span><h3>Forme récente</h3><p>Résultats et tendances domicile / extérieur.</p></article>
-        <article class="feature"><span class="feature-icon">◎</span><h3>Suivi réel</h3><p>Historique des pronostics et bilan mesuré.</p></article>
-        <article class="feature"><span class="feature-icon">⚑</span><h3>Gestion du risque</h3><p>Pas de sélection si les données sont insuffisantes.</p></article>
+
+        <article class="feature">
+          <span class="feature-icon">⌁</span>
+          <h3>Probabilités</h3>
+          <p>Estimations 1N2, buts et double chance.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-icon">◷</span>
+          <h3>Forme récente</h3>
+          <p>Résultats et tendances domicile / extérieur.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-icon">◎</span>
+          <h3>Suivi réel</h3>
+          <p>Historique des pronostics et bilan mesuré.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-icon">⚑</span>
+          <h3>Gestion du risque</h3>
+          <p>Pas de sélection si les données sont insuffisantes.</p>
+        </article>
+
       </div>
-      <section class="notice"><strong>Joue responsable.</strong><p>Les probabilités ne sont pas des certitudes. Les paris sportifs comportent un risque de perte d'argent. PREDIXA ne garantit aucun gain.</p></section>
+
+      <section class="notice" id="history">
+        <strong>Joue responsable.</strong>
+        <p>
+          Les probabilités ne sont pas des certitudes.
+          Les paris sportifs comportent un risque de perte d'argent.
+          PREDIXA ne garantit aucun gain.
+        </p>
+      </section>
+
     </main>
-    <nav class="bottom-nav"><a class="active" href="./"><span>⌂</span>Accueil</a><a href="#matches"><span>⚽</span>Matchs</a><a href="#method"><span>⌁</span>Analyses</a><a href="#history"><span>◷</span>Suivi</a></nav>
+
+    <nav class="bottom-nav">
+      <a class="active" href="./"><span>⌂</span>Accueil</a>
+      <a href="#matches"><span>⚽</span>Matchs</a>
+      <a href="#method"><span>⌁</span>Analyses</a>
+      <a href="#history"><span>◷</span>Suivi</a>
+    </nav>
+
   </div>
-  <script src="./app.js?v=2"></script>
+
+  <!-- Chargement du nouveau JavaScript -->
+  <script src="./app.js?v=3"></script>
+
 </body>
 </html>
