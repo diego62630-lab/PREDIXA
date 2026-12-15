@@ -1,10 +1,24 @@
 {
+  "id": "./",
   "name": "PREDIXA - Pronostics Football",
   "short_name": "PREDIXA",
   "lang": "fr",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#070b14",
-  "theme_color": "#070b14",
-  "description": "Analyses et probabilités football transparentes."
+  "background_color": "#070B14",
+  "theme_color": "#070B14",
+  "description": "Analyses et probabilités football transparentes.",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
