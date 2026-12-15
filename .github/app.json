@@ -1,0 +1,17 @@
+
+{
+  "appName": "PREDIXA",
+  "appId": "com.diego62630.predixa",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "apkName": "PREDIXA",
+  "url": "https://diego62630-lab.github.io/PREDIXA/",
+  "androidScheme": "https",
+  "allowCleartext": true,
+  "allowNavigation": [],
+  "permissions": [],
+  "orientation": "portrait",
+  "backgroundColor": "#070B14",
+  "splashColor": "#070B14",
+  "offlinePage": true
+}
